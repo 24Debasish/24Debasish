@@ -1,6 +1,8 @@
 
 # 👋 Hi, I'm Debasish Ghosh
 
+![GitHub Banner](assets/github-banner.png)
+
 # Aspiring ASIC Physical Design Engineer | STA Engineer
 
 **RTL to GDSII | Physical Design | Static Timing Analysis | TCL Scripting**
