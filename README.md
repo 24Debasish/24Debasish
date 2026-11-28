@@ -1,16 +1,10 @@
 ```markdown
 # 👋 Hi, I'm Debasish Ghosh
 
-![GitHub Banner](assets/github-banner.png)
-
 # Aspiring ASIC Physical Design Engineer | STA Engineer
 
 **RTL to GDSII | Physical Design | Static Timing Analysis | TCL Scripting**
 
-![VLSI](https://img.shields.io/badge/Domain-VLSI%20Design-blue)
-![Physical Design](https://img.shields.io/badge/Role-Physical%20Design%20Fresher-success)
-![EDA](https://img.shields.io/badge/EDA-Synopsys-orange)
-![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen)
 
 ---
 
@@ -36,14 +30,7 @@ Currently, I am eagerly looking for an opportunity as an **ASIC Physical Design 
 
 ---
 
-## 🛠️ Technical Skills
 
-### EDA Tools
-
-![ICC2](https://img.shields.io/badge/Synopsys-ICC2-blue?style=for-the-badge)
-![PrimeTime](https://img.shields.io/badge/Synopsys-PrimeTime-orange?style=for-the-badge)
-![Design Compiler](https://img.shields.io/badge/Synopsys-Design%20Compiler-blueviolet?style=for-the-badge)
-![Tessent](https://img.shields.io/badge/Siemens-Tessent-green?style=for-the-badge)
 
 ### ASIC Physical Design
 
@@ -58,12 +45,7 @@ Currently, I am eagerly looking for an opportunity as an **ASIC Physical Design 
 - Physical Design Debugging
 - RTL-to-GDSII Implementation Flow
 
-### Programming & Scripting
 
-![TCL](https://img.shields.io/badge/TCL-Scripting-blue?style=for-the-badge)
-![Verilog](https://img.shields.io/badge/Verilog-HDL-orange?style=for-the-badge)
-![C](https://img.shields.io/badge/C-Programming-blue?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Programming-yellow?style=for-the-badge)
 
 ### Operating System
 
@@ -167,15 +149,7 @@ I am open to entry-level opportunities, internships, and challenging projects in
 
 ---
 
-## 🤝 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](YOUR_GITHUB_URL)
-
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL_ADDRESS)
-
----
 
 ## 💡 Turning Logic into Silicon
 
