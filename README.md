@@ -151,9 +151,15 @@ To begin my professional career as an **ASIC Physical Design Engineer or STA Eng
 
 I am open to entry-level opportunities, internships, and challenging projects in the VLSI industry.
 
+## 🤝 Let's Connect
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](YOUR_GITHUB_URL)
 
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL_ADDRESS)
+
+---
 
 ## 💡 Turning Logic into Silicon
 
