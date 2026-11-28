@@ -1,4 +1,4 @@
-```markdown
+
 # 👋 Hi, I'm Debasish Ghosh
 
 # Aspiring ASIC Physical Design Engineer | STA Engineer
@@ -147,7 +147,7 @@ To begin my professional career as an **ASIC Physical Design Engineer or STA Eng
 
 I am open to entry-level opportunities, internships, and challenging projects in the VLSI industry.
 
----
+
 
 
 
