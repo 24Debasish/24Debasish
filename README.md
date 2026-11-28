@@ -1,7 +1,9 @@
 
 # 👋 Hi, I'm Debasish Ghosh
 
-[GitHub Banner](https://1drv.ms/i/c/0e983e5ea49f64bf/IQBeb2FOn8QeQ5o2E5-SxYwsAc7blMvZNA6Z396v4xr4MDQ?e=szhtKQ)
+![Debasish Ghosh - ASIC Physical Design Engineer](assets/github-banner.png)
+
+## Aspiring ASIC Physical Design Engineer | STA Engineer
 
 # Aspiring ASIC Physical Design Engineer | STA Engineer
 
